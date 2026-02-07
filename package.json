@@ -1,0 +1,21 @@
+{
+  "name": "hono-node-the-fastest-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.26.2",
+  "scripts": {
+    "bench": "bash scripts/bench.sh"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@remix-run/node-fetch-server": "^0.13.0",
+    "@whatwg-node/server": "^0.10.18",
+    "hono": "^4.11.7",
+    "srvx": "^0.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.10",
+    "typescript": "^5.9.3"
+  }
+}
