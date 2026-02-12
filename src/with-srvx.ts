@@ -1,4 +1,4 @@
-import { serve } from "srvx";
+import { serve } from "srvx/node";
 import { honoApp } from "./hono-app.ts";
 
 serve({

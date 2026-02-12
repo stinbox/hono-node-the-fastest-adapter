@@ -13,7 +13,7 @@ for adapter in "${ADAPTERS[@]}"; do
   sleep 1
 
   # ベンチマーク実行
-  npx --loglevel=error autocannon http://localhost:3000/hello
+  bombardier -m POST -H "Content-Type: application/json" -b '{"name":"Hono"}' http://localhost:3000/hello
 
   # サーバー終了
   kill $PID

@@ -5,14 +5,15 @@
   "type": "module",
   "packageManager": "pnpm@10.26.2",
   "scripts": {
-    "bench": "bash scripts/bench.sh"
+    "bench:get": "bash scripts/bench-get.sh",
+    "bench:post": "bash scripts/bench-post.sh"
   },
   "dependencies": {
     "@hono/node-server": "^1.19.9",
     "@remix-run/node-fetch-server": "^0.13.0",
     "@whatwg-node/server": "^0.10.18",
     "hono": "^4.11.7",
-    "srvx": "^0.11.0"
+    "srvx": "^0.11.4"
   },
   "devDependencies": {
     "@types/node": "^24.10.10",
